@@ -1,9 +1,9 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T01:45:03.531378",
-  "total_reviews": 7,
+  "generated_at": "2026-12-08T22:50:21.069316",
+  "total_reviews": 6,
   "ios_count": 4,
-  "android_count": 3,
+  "android_count": 2,
   "items": [
     {
       "platform": "ios",
@@ -73,18 +73,6 @@
       "title": "",
       "body": "verdaderamente esta funcional, lo unico que tienes que verificarte kyc para gozar de su p2p y todos sus beneficios",
       "date": "1796171082",
-      "territory": "es",
-      "proposed_response": "",
-      "approved": false
-    },
-    {
-      "platform": "android",
-      "id": "00d9879e-2516-437f-b967-b32b3995c5d8",
-      "author": "Hugo Humerez",
-      "rating": 5,
-      "title": "",
-      "body": "Myy buena aplicación",
-      "date": "1796141474",
       "territory": "es",
       "proposed_response": "",
       "approved": false

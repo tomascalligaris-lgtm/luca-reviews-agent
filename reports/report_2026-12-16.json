@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:24:51.101904",
-  "total_reviews": 8,
-  "ios_count": 5,
+  "generated_at": "2026-12-16T20:37:45.696316",
+  "total_reviews": 9,
+  "ios_count": 6,
   "android_count": 3,
   "items": [
     {
@@ -38,6 +38,18 @@
       "body": "No cumplen sus promociones y el soporte técnico es nulo, el bot del chat no soluciona nada y la transferencia a un operador nunca ocurre, los correos de reclamo tampoco son contestados",
       "date": "2026-11-13T08:10:17-08:00",
       "territory": "BOL",
+      "proposed_response": "",
+      "approved": false
+    },
+    {
+      "platform": "ios",
+      "id": "00000192-9a99-fb03-496c-f0d300000000",
+      "author": "Joséjfc",
+      "rating": 1,
+      "title": "Decepción",
+      "body": "Hace 2 días que tengo error en verificar mis datos para tener mi cuenta en usd, el soporte a veces no responde por ende se cierra el chat, y cuando responden no me solucionan el problema, muy flojo.",
+      "date": "2026-05-28T12:26:07-07:00",
+      "territory": "ARG",
       "proposed_response": "",
       "approved": false
     },
